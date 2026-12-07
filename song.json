@@ -4,7 +4,10 @@
     "nasncoz": [
       [
         0,
-        6
+        6,
+        {
+          "end_offset": 1240
+        }
       ]
     ],
     "naaaasncoz": [
